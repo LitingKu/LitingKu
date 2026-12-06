@@ -4,7 +4,7 @@ I'm a Ph.D. student in **Biostatistics** at the MD Anderson Cancer Center UTHeal
 
 🌐 [litingku.github.io](https://litingku.github.io) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=B8vPMt0AAAAJ&hl=en) · 💼 [LinkedIn](https://www.linkedin.com/in/li-ting-ku-882103172/) · 🆔 [ORCID](https://orcid.org/0000-0001-5769-3539)
 
-### 🔬 Research software
+### 🔬 Research software & projects
 
 **[SpaCCI](https://github.com/LitingKu/SpaCCI)**: spatially aware cell–cell interaction analysis for spatial transcriptomics (R package on CRAN)<br>
 [![CRAN version](https://www.r-pkg.org/badges/version/SpaCCI)](https://CRAN.R-project.org/package=SpaCCI)
@@ -14,6 +14,8 @@ I'm a Ph.D. student in **Biostatistics** at the MD Anderson Cancer Center UTHeal
 **[Benchmarking-CCI](https://github.com/LitingKu/Benchmarking-CCI)**: benchmarking cell–cell interaction tools for spatially resolved transcriptomics<br>
 [![Genome Biology 2026](https://img.shields.io/badge/Genome%20Biology-2026-0a7bbc)](https://doi.org/10.1186/s13059-026-04063-5)
 [![Documentation](https://readthedocs.org/projects/benchmarking-cci/badge/?version=latest)](https://benchmarking-cci.readthedocs.io/en/latest/)
+
+**[TabNet vs. random forest on patient-tracked data](https://github.com/LitingKu/BMI-6334-Deep-Learning-in-Biomedical-Informatics-BMI6334_FA24-/tree/main/Final_Project)**: comparing a deep learning model for tabular data (TabNet, tuned with Optuna) with a random forest to predict treatments and conditions from symptoms logged by 16,000+ patients with autoimmune illnesses (course project)
 
 **[CRT-power-binary-GLMM](https://github.com/LitingKu/CRT-power-binary-GLMM)**: maximum likelihood power calculation for cluster randomized trials with binary outcomes (M.S. thesis, Yale)
 
