@@ -21,6 +21,13 @@ I'm a Ph.D. student in **Biostatistics** at the MD Anderson Cancer Center UTHeal
 
 ### 🛠️ Tools
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" alt="Languages in my code: R 57%, Python 37%, C++ 6%" width="440">
+</picture>
+
+**Frameworks:** PyTorch · scikit-learn · TensorFlow/Keras · Optuna · lme4 · Rcpp
+
 ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![C++ (Rcpp)](https://img.shields.io/badge/C%2B%2B%20(Rcpp)-00599C?logo=cplusplus&logoColor=white)

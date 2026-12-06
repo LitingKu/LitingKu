@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="170" viewBox="0 0 440 170" role="img" aria-labelledby="t d">
+<title id="t">Languages in my code</title>
+<desc id="d">R 57%, Python 37%, C++ 6%</desc>
+<path d="M85.00,13.00 A72,72 0 1 1 55.37,150.62 L66.07,126.93 A46,46 0 1 0 85.00,39.00 Z" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"><title>R: 57%</title></path>
+<path d="M55.37,150.62 A72,72 0 0 1 59.52,17.66 L68.72,41.98 A46,46 0 0 0 66.07,126.93 Z" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"><title>Python: 37%</title></path>
+<path d="M59.52,17.66 A72,72 0 0 1 85.00,13.00 L85.00,39.00 A46,46 0 0 0 68.72,41.98 Z" fill="#00b894" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"><title>C++: 6%</title></path>
+<text x="85" y="83" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1f2328">Code</text>
+<text x="85" y="99" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#59636e">by language</text>
+<text x="190" y="24" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">Languages in my code</text>
+<rect x="190" y="39" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="210" y="49" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#1f2328">R</text>
+<text x="340" y="49" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">57%</text>
+<rect x="190" y="69" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="210" y="79" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#1f2328">Python</text>
+<text x="340" y="79" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">37%</text>
+<rect x="190" y="99" width="12" height="12" rx="3" fill="#00b894"/>
+<text x="210" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#1f2328">C++</text>
+<text x="340" y="109" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2328">6%</text>
+<text x="190" y="142" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#59636e">Share of code in my public repos</text>
+</svg>
