@@ -15,7 +15,7 @@ I'm a Ph.D. student in **Biostatistics** at the MD Anderson Cancer Center UTHeal
 [![Genome Biology 2026](https://img.shields.io/badge/Genome%20Biology-2026-0a7bbc)](https://doi.org/10.1186/s13059-026-04063-5)
 [![Documentation](https://readthedocs.org/projects/benchmarking-cci/badge/?version=latest)](https://benchmarking-cci.readthedocs.io/en/latest/)
 
-**[TabNet vs. random forest on patient-tracked data](https://github.com/LitingKu/BMI-6334-Deep-Learning-in-Biomedical-Informatics-BMI6334_FA24-/tree/main/Final_Project)**: comparing a deep learning model for tabular data (TabNet, tuned with Optuna) with a random forest to predict treatments and conditions from symptoms logged by 16,000+ patients with autoimmune illnesses (course project)
+**[TabNet vs. random forest on patient-tracked data](https://github.com/LitingKu/BMI-6334-Deep-Learning-in-Biomedical-Informatics-FA25)**: comparing a deep learning model for tabular data (TabNet, tuned with Optuna) with a random forest to predict treatments and conditions from symptoms logged by 16,000+ patients with autoimmune illnesses (course project)
 
 **[CRT-power-binary-GLMM](https://github.com/LitingKu/CRT-power-binary-GLMM)**: maximum likelihood power calculation for cluster randomized trials with binary outcomes (M.S. thesis, Yale)
 
