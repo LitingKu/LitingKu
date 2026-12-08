@@ -6,6 +6,8 @@ I'm a Ph.D. student in **Biostatistics** at the MD Anderson Cancer Center UTHeal
 
 ### 🔬 Research software & projects
 
+**CONTACT**: Scalable Detection of Spatially Variable, Cell-Type-Specific Interactions in High-Resolution Spatial Transcriptomics (Coming soon  ˶ᵒ ᵕ ˂ಣᐝ  )
+
 **[SpaCCI](https://github.com/LitingKu/SpaCCI)**: spatially aware cell–cell interaction analysis for spatial transcriptomics targeting spot-level spatial data (R package on CRAN)<br>
 [![CRAN version](https://www.r-pkg.org/badges/version/SpaCCI)](https://CRAN.R-project.org/package=SpaCCI)
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/grand-total/SpaCCI)](https://CRAN.R-project.org/package=SpaCCI)
