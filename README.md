@@ -1,6 +1,6 @@
 ## Hi, I'm Li-Ting 👋
 
-I'm a Ph.D. student in **Biostatistics** at the MD Anderson Cancer Center UTHealth Houston Graduate School of Biomedical Sciences, advised by Dr. Ziyi Li and Dr. Liang Li. I develop **statistical methods for spatial transcriptomics and single-cell genomics**, with a focus on finding where, and between which cell types, cells communicate within a tissue.
+I'm a Ph.D. student in **Biostatistics** at the MD Anderson Cancer Center UTHealth Houston Graduate School of Biomedical Sciences, advised by Dr. Ziyi Li and Dr. Liang Li. I develop **statistical methods for spatial transcriptomics and single-cell genomics**, with a focus on finding where, and between which cell types, cells communicate within a tissue. I'm interested in translational research to identify disease, cancer-related cellular interactions and therapeutic targets.
 
 🌐 [litingku.github.io](https://litingku.github.io) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=B8vPMt0AAAAJ&hl=en) · 💼 [LinkedIn](https://www.linkedin.com/in/li-ting-ku-882103172/) · 🆔 [ORCID](https://orcid.org/0000-0001-5769-3539)
 
