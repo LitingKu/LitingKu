@@ -1,4 +1,4 @@
-## Hi, I'm Li-Ting 👋
+## Hi, I'm Li-Ting ฅ՞•ﻌ•՞ฅ   
 
 I'm a Ph.D. student in **Biostatistics** at the MD Anderson Cancer Center UTHealth Houston Graduate School of Biomedical Sciences. I develop **statistical methods for spatial transcriptomics and single-cell genomics**, with a focus on finding where, and between which cell types, cells communicate within a tissue. I'm interested in translational research to identify disease, cancer-related cellular interactions and therapeutic targets.
 
